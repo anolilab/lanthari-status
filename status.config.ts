@@ -26,6 +26,7 @@ export default definePage({
     // The clocks that planned work is written for.
     timeZone: "Europe/Berlin",
     language: "de",
+    languages: ["de", "en"],
 
     // The look of lanthari.de: a grey canvas and black. Only light, as the spirit's black body cannot be seen on a dark page.
     brand: {
