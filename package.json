@@ -1,0 +1,17 @@
+{
+    "name": "lanthari-status",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "plainstatus build",
+        "deploy": "wrangler deploy",
+        "preview": "plainstatus preview",
+        "setup": "plainstatus setup"
+    },
+    "dependencies": {
+        "@anolilab/plainstatus": "^0.1.1"
+    },
+    "devDependencies": {
+        "wrangler": "^4.177.0"
+    }
+}

@@ -1,0 +1,41 @@
+{
+	"name": "lanthari-status",
+	"main": "worker.ts",
+	"compatibility_date": "2026-09-01",
+	// The second flag lets it ask for your own public addresses as a visitor does.
+	"compatibility_flags": [
+		"nodejs_compat",
+		"global_fetch_strictly_public"
+	],
+	"triggers": {
+		"crons": [
+			"* * * * *"
+		]
+	},
+	// No id: the first deploy makes the database, later ones find it.
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lanthari-status",
+			"database_id": "e7027681-6898-4973-b698-8edbe269fa40"
+		}
+	],
+	// The second look, before a part is called down. Cloudflare runs it in Europe and in America, in turn.
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "ELSEWHERE",
+				"class_name": "Elsewhere"
+			}
+		]
+	},
+	"exports": {
+		"Elsewhere": {
+			"type": "durable-object",
+			"storage": "sqlite"
+		}
+	},
+	"observability": {
+		"enabled": true
+	}
+}
