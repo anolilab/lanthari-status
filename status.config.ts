@@ -15,7 +15,7 @@ const readStores = (body: unknown): Reading => {
 export default definePage({
     id: "lanthari",
     name: "Lanthari",
-    url: "https://anolilab.github.io/lanthari-status/",
+    url: "https://status.lanthari.de/",
 
     // The checker's address. `npm run setup` writes it.
     checker: "https://lanthari-status.lanthari.workers.dev",
